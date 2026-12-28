@@ -1,0 +1,168 @@
+*{
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+h2{text-align: center;
+margin-top: 10px;
+color: #5b3d1b;}
+
+.line{width: 220px ;
+height: 2px;
+background-color:#d2d7a0;
+margin: auto;
+margin-bottom: -11px;}
+body{perspective: 700px;
+background-color:rgb(251, 242, 232);}
+.container{
+width: 90%;
+margin: auto;
+}
+section{
+padding:30px 0;
+position: relative;
+left: 50px;
+margin: auto;
+transform-style: preserve-3d;
+float: left;
+}
+
+section,.front,.back{
+width: 240;
+height:280px;
+transition: all .9s;
+}
+.front{
+z-index: 2;
+backface-visibility: hidden;
+
+background-position:fixed;
+background-size: cover;
+}
+.back{background-color:#A3A77A;
+transform: rotateY(180deg);
+}
+
+.front,.back{
+position: absolute;
+}
+
+section:hover{
+transform: rotateY(180deg);
+}
+
+.front1{
+background-image: url(../imges/sofa.jpg);
+background-position: center;
+}
+
+.front2{
+background-image:url(../imges/foto.jpg) ;
+background-position: center;
+
+}
+
+.front3{
+background-image: url(../imges/planet.jpg);
+background-position: center;
+}
+.front4{
+background-image: url(../imges/cato.jpg);
+background-position: center;
+}
+
+.front5{
+background-image: url(../imges/random.jpg);
+background-position: center;
+}
+
+.front6{
+background-image: url(../imges/vase.jpg);
+background-position: center;
+}
+
+.front7{
+background-image: url(../imges/candel.jpg);
+background-position: center;
+}
+
+.front8{
+background-image: url(../imges/chair.jpg);
+background-position: center;
+}
+
+
+.parent section{
+
+    margin-right: 25px;
+
+ margin-bottom: 20px;
+
+
+
+}
+
+
+
+h3{
+text-align: center;
+font-size: 18px;
+color:#5b3d1b;
+margin-bottom:20px;
+}
+
+.back{
+padding:15px;
+line-height: 20px;
+}
+
+p{
+text-align: center;
+color: rgb(254, 237, 211);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
